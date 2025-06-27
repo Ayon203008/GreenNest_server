@@ -5,8 +5,7 @@ const cors = require('cors')
 require('dotenv').config()
 const { MongoClient, ServerApiVersion, ObjectId } = require('mongodb');
 
-// NuVJScB1m4I4sAxV
-// garden
+
 
 
 //middle ware  
